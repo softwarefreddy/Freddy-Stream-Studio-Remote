@@ -6,7 +6,7 @@
 
 > **TESTING ONLY — please read before installing.** This Android preview requires a compatible Freddy Stream Studio desktop test build. Native phone-to-desktop pairing and live hardware testing are still in progress. The older publicly released Studio installers do not contain this matching Remote Control service.
 
-[Download the Android testing APK](Freddy-Stream-Studio-Remote-Testing.apk) · [SHA-256 checksum](SHA256SUMS.txt) · [Test report](TEST-REPORT.md)
+[Download the Android testing APK](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote/releases/download/remote-testing-1/Freddy-Stream-Studio-Remote-Testing.apk) · [SHA-256 checksum](SHA256SUMS.txt) · [Test report](TEST-REPORT.md)
 
 ## What this release includes
 
@@ -33,7 +33,7 @@ A compatible desktop public release is **pending**. If you do not already have t
 
 ## Install the test APK
 
-1. Download [Freddy-Stream-Studio-Remote-Testing.apk](Freddy-Stream-Studio-Remote-Testing.apk) from this repository, not an unknown mirror.
+1. Download [Freddy-Stream-Studio-Remote-Testing.apk](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote/releases/download/remote-testing-1/Freddy-Stream-Studio-Remote-Testing.apk) from this repository, not an unknown mirror.
 2. Confirm the SHA-256 checksum listed below or in [SHA256SUMS.txt](SHA256SUMS.txt).
 3. **If you previously installed V1–V4 of the testing app, uninstall that earlier Remote app first.** These builds used different private testing signing keys. Android correctly prevents an in-place update signed by a different key; uninstalling the earlier Remote removes its app data. Your Freddy Studio desktop installation is unaffected.
 4. Open the downloaded APK on Android and use the normal Android installation flow. If the device blocks sideloading, follow the Android installation prompt for this specific source or choose not to install. Do not disable device-wide security protections.
