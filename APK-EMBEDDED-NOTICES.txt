@@ -1,0 +1,13 @@
+Freddy Stream Studio Remote (private Android test)
+OkHttp 4.12.0 — Square, Inc. — Apache License 2.0 — https://github.com/square/okhttp
+Okio JVM 3.6.0 — Square, Inc. — Apache License 2.0 — https://github.com/square/okio
+Kotlin Standard Library 1.9.10 — JetBrains and contributors — Apache License 2.0 — https://github.com/JetBrains/kotlin
+Public Suffix List — Mozilla Public License 2.0 — https://publicsuffix.org/list/public_suffix_list.dat
+Upstream dependencies are not modified. Freddy Software branding belongs to the project.
+
+--- Public suffix notice ---
+Note that publicsuffixes.gz is compiled from The Public Suffix List:
+https://publicsuffix.org/list/public_suffix_list.dat
+
+It is subject to the terms of the Mozilla Public License, v. 2.0:
+https://mozilla.org/MPL/2.0/
